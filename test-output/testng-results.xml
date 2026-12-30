@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="0" failed="6" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-30T16:49:56 IST" name="Default suite" finished-at="2026-12-30T16:49:59 IST" duration-ms="3326">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4b0d79fc]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2026-12-30T16:49:56 IST" name="Default test" finished-at="2026-12-30T16:49:59 IST" duration-ms="3326">
+      <class name="testRunner.TestRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:testRunner.TestRunner@4b0d79fc]" started-at="2026-12-30T16:49:56 IST" name="setUpClass" finished-at="2026-12-30T16:49:58 IST" duration-ms="2022" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@3e84111a]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4b0d79fc]" started-at="2026-12-30T16:49:58 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-30T16:49:59 IST" duration-ms="646" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["To verify the functionality of Pipeline Kanban module"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["To verify the functionality of Pipeline Kanban page"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="io.cucumber.testng.UndefinedStepException">
+            <message>
+              <![CDATA[The step 'opportunity should be created "Customer is required"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then("opportunity should be created {string}")
+public void opportunity_should_be_created(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'opportunity should be created "Customer is required"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then("opportunity should be created {string}")
+public void opportunity_should_be_created(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+at ✽.opportunity should be created "Customer is required"(file:///C:/Users/hs/eclipse-workspace/Crmtask/src/test/resources/features/Pipeline.feature:15)
+]]>
+            </full-stacktrace>
+          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4b0d79fc]" started-at="2026-12-30T16:49:59 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-30T16:49:59 IST" duration-ms="72" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["To verify the functionality of Pipeline Kanban module"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["To verify the functionality of Pipeline Kanban page"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="io.cucumber.testng.UndefinedStepException">
+            <message>
+              <![CDATA[The step 'opportunity should be created "Deal Name * is required"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then("opportunity should be created {string}")
+public void opportunity_should_be_created(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'opportunity should be created "Deal Name * is required"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then("opportunity should be created {string}")
+public void opportunity_should_be_created(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+at ✽.opportunity should be created "Deal Name * is required"(file:///C:/Users/hs/eclipse-workspace/Crmtask/src/test/resources/features/Pipeline.feature:15)
+]]>
+            </full-stacktrace>
+          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4b0d79fc]" started-at="2026-12-30T16:49:59 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-30T16:49:59 IST" duration-ms="103" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["To verify the functionality of Pipeline Kanban module"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["To verify the functionality of Pipeline Kanban page"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="io.cucumber.testng.UndefinedStepException">
+            <message>
+              <![CDATA[The step 'opportunity should be created "Expected close date is required"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then("opportunity should be created {string}")
+public void opportunity_should_be_created(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'opportunity should be created "Expected close date is required"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then("opportunity should be created {string}")
+public void opportunity_should_be_created(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+at ✽.opportunity should be created "Expected close date is required"(file:///C:/Users/hs/eclipse-workspace/Crmtask/src/test/resources/features/Pipeline.feature:15)
+]]>
+            </full-stacktrace>
+          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4b0d79fc]" started-at="2026-12-30T16:49:59 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-30T16:49:59 IST" duration-ms="62" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["To verify the functionality of Pipeline Kanban module"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["To verify the functionality of Pipeline Kanban page"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="io.cucumber.testng.UndefinedStepException">
+            <message>
+              <![CDATA[The step 'opportunity should be created "Opportunity created successsfully"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then("opportunity should be created {string}")
+public void opportunity_should_be_created(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'opportunity should be created "Opportunity created successsfully"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then("opportunity should be created {string}")
+public void opportunity_should_be_created(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+at ✽.opportunity should be created "Opportunity created successsfully"(file:///C:/Users/hs/eclipse-workspace/Crmtask/src/test/resources/features/Pipeline.feature:15)
+]]>
+            </full-stacktrace>
+          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4b0d79fc]" started-at="2026-12-30T16:49:59 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-30T16:49:59 IST" duration-ms="70" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["To verify the functionality of Pipeline Kanban module"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["To verify the functionality of Pipeline Kanban page"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="io.cucumber.testng.UndefinedStepException">
+            <message>
+              <![CDATA[The step 'opportunity should be created "Opportunity created successfully"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then("opportunity should be created {string}")
+public void opportunity_should_be_created(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'opportunity should be created "Opportunity created successfully"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then("opportunity should be created {string}")
+public void opportunity_should_be_created(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+at ✽.opportunity should be created "Opportunity created successfully"(file:///C:/Users/hs/eclipse-workspace/Crmtask/src/test/resources/features/Pipeline.feature:15)
+]]>
+            </full-stacktrace>
+          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4b0d79fc]" started-at="2026-12-30T16:49:59 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-30T16:49:59 IST" duration-ms="57" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["To verify the functionality of Pipeline Kanban module"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["To verify the functionality of Pipeline Kanban page"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="io.cucumber.testng.UndefinedStepException">
+            <message>
+              <![CDATA[The step 'opportunity should be created "Opportunity created successfully"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then("opportunity should be created {string}")
+public void opportunity_should_be_created(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'opportunity should be created "Opportunity created successfully"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then("opportunity should be created {string}")
+public void opportunity_should_be_created(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+at ✽.opportunity should be created "Opportunity created successfully"(file:///C:/Users/hs/eclipse-workspace/Crmtask/src/test/resources/features/Pipeline.feature:15)
+]]>
+            </full-stacktrace>
+          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:testRunner.TestRunner@4b0d79fc]" started-at="2026-12-30T16:49:59 IST" name="tearDownClass" finished-at="2026-12-30T16:49:59 IST" duration-ms="172" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- testRunner.TestRunner -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
